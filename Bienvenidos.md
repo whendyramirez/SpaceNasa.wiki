@@ -4,3 +4,5 @@ Datas utilizados:
 2. Data de Cáncer de Panamá
 3. Data de Precipitación de EE.UU.
 3. Data de Humedad de Panamá.
+
+***
